@@ -7,7 +7,7 @@ import cottonFabric from '@/assets/cotton-pinterest.jpg';
 import cottonBlendsFabric from '@/assets/cotton-blends-pinterest.jpg';
 import linenFabric from '@/assets/linen-new.jpg';
 import jacquardFabric from '@/assets/jacquard-pinterest.jpg';
-import viscoseFabric from '@/assets/viscose-pinterest.jpg';
+import viscoseFabric from '@/assets/viscose-new.jpg';
 import twillDrillsFabric from '@/assets/twill-drills-new.jpg';
 import upholsteryFabric from '@/assets/upholstery-home-furnishing-new.jpg';
 import crepeHighTwistFabric from '@/assets/crepe-high-twist-new.jpg';

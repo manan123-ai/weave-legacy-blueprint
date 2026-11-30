@@ -52,7 +52,7 @@ const WhyJankiNath = () => {
     { big: '200+', title: 'Fabric Constructions', detail: '' },
     { big: '', title: 'Sampling to Bulk', detail: 'Small quantities to bulk · sampling from 150 m' },
     { big: '', title: 'Custom Development', detail: 'from Yarn to Finished Fabric' },
-    { big: '', title: 'FOB New Delhi', detail: 'Direct Export' },
+    { big: '', title: 'Ex Delhi', detail: 'Mill-Direct Export' },
   ];
 
   return (
