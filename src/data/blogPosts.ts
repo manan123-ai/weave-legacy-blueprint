@@ -542,6 +542,38 @@ export const blogPosts: BlogPost[] = [
       "[Contact us](/contact): jcofabrics@yahoo.co.in",
     ],
   },
+  {
+    slug: 'twill-drill-gabardine-duck-compared',
+    title: 'Twill, Drill, Gabardine and Duck Compared: Which Cotton Fabric for Which Use',
+    metaDescription:
+      'Twill, drill, gabardine and duck compared: how each is woven, how it feels and where it is used, for workwear, trousers, uniforms, bags and home.',
+    excerpt:
+      'Four strong cotton fabrics that look alike on a swatch card. How each is woven, how it feels and where it is used.',
+    date: '2026-11-30',
+    dateDisplay: 'November 30, 2026',
+    author: 'Manan Bhasin',
+    content: [
+      "Buyers often ask for \"a strong cotton fabric\" without saying which one. Twill, drill, gabardine and duck are four common answers. They look similar on a swatch card but behave differently. This guide explains how each is woven, how it feels and where it is used.",
+      "## The quick comparison",
+      "TABLE:Fabric|Weave|Typical feel|Common uses\\nTwill|Twill (diagonal rib)|Strong, drapes well|Trousers, shirts, jackets, casualwear\\nDrill|Heavier twill, usually 2/1 or 3/1|Firm, hard-wearing|Workwear, uniforms\\nGabardine|Tightly woven, smooth-faced twill|Smooth, wrinkle resistant|Formal trousers, suits, coats\\nDuck|Plain weave, tightly woven|Heavy, stiff, very durable|Bags, aprons, upholstery, home use",
+      "## Twill",
+      "Twill is a weave, not a fibre. The weft yarn passes over two or more warp yarns before going under, and each row steps across, which makes the diagonal rib you can see on the cloth. Compared with plain weave, twill is stronger and drapes better at the same yarn weight, which is why it is used so widely.",
+      "## Drill",
+      "Drill is a heavier twill, usually 2/1 or 3/1, used where strength matters. The \"2/1\" or \"3/1\" describes how the weft passes over two or three warp yarns and under one. Drill is firm and hard-wearing, so it is common in workwear and uniforms.",
+      "## Gabardine",
+      "Gabardine is a tightly woven, smooth-faced twill. The close weave gives it good wrinkle resistance and a clean surface, which suits formal trousers, suits and coats.",
+      "## Duck",
+      "Duck is different from the other three, because it is a plain weave, not a twill. It is a tightly woven, heavy cotton cloth, stiffer than twill. Its constructions are often described by yarn counts, for example a duck of 16 x 8. Our guide on [how to read a fabric construction](/blog/how-to-read-a-fabric-construction) explains what those numbers mean. Duck is used for bags, aprons, tool rolls and some home and upholstery uses.",
+      "## How to choose",
+      "If you need drape and comfort at moderate weight, start with twill. If strength and wear matter most, choose drill. If you want a smooth, formal surface that resists creasing, choose gabardine. If you need a heavy, stiff, very durable cloth, choose duck.",
+      "Fibre, weight and finish still matter. The same weave can be made in cotton, cotton blends and other fibres, in greige, dyed or yarn-dyed finishes. Tell us the end use and we will suggest the construction.",
+      "## Sending an enquiry",
+      "Send the construction if you have it, the composition, width, weight target, finish, colour reference, quantity and end use. [How to brief a fabric manufacturer](/blog/how-to-brief-a-fabric-manufacturer) lists the details that help most, and [how our sampling works](/sampling) explains the next step. See also our [twill and drill fabric](/fabrics/twill) and [cotton fabric](/fabrics/cotton) ranges.",
+      "Related reading: [How to read a fabric construction](/blog/how-to-read-a-fabric-construction) | [How to brief a fabric manufacturer](/blog/how-to-brief-a-fabric-manufacturer) | [Twill and drill fabric range](/fabrics/twill) | [Cotton fabric range](/fabrics/cotton) | [How our sampling works](/sampling)",
+      "Choosing a fabric? Reach out directly: jcofabrics@yahoo.co.in | [WhatsApp: +91 9891542727](https://wa.me/919891542727)",
+      "[Contact us](/contact): jcofabrics@yahoo.co.in",
+    ],
+  },
 ];
 
 export const getPostBySlug = (slug: string) =>
