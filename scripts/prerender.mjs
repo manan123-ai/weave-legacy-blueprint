@@ -28,6 +28,7 @@ const ROUTES = [
   '/blog/gots-ocs-grs-oeko-tex-certification-comparison',
   '/blog/how-to-brief-a-fabric-manufacturer',
   '/blog/how-to-read-a-fabric-construction',
+  '/blog/twill-drill-gabardine-duck-compared',
 ];
 
 const DIST = path.resolve('dist');
