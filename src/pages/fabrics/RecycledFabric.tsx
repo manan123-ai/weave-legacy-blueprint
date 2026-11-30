@@ -9,8 +9,8 @@ const RecycledFabric = () => (
     slug="recycled"
     productName="Recycled Fabric"
     title="Recycled Fabric — GRS Certified Recycled Cotton & Recycled Polyester Blends"
-    metaTitle="GRS Certified Recycled Fabric Manufacturer & Exporter India | JNC"
-    metaDescription="GRS certified recycled cotton and recycled polyester blend woven fabric from India for garments and home furnishing. Small quantities to bulk."
+    metaTitle="Recycled Fabric Manufacturer & Exporter India | JNC Fabrics"
+    metaDescription="Woven recycled cotton and recycled polyester blend fabric from India for garments and home. GRS certified fabric available. Small quantities to bulk."
     keywords="recycled fabric manufacturer India GRS certified, recycled cotton fabric India, recycled polyester blend fabric exporter"
     intro="Janki Nath & Co. makes woven fabric with recycled cotton and recycled polyester blend yarns, to your requirement. GRS (Global Recycled Standard) certified fabric is available, depending on the quality. GRS verifies the recycled content in the fabric and confirms responsible social, environmental and chemical practices in the supply chain, and is requested by many sustainability-focused brands and retailers."
     images={[

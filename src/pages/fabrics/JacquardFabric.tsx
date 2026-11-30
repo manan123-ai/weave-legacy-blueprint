@@ -13,8 +13,8 @@ const JacquardFabric = () => (
     slug="jacquard"
     productName="Jacquard Fabric"
     title="Jacquard Woven Fabrics — Complex Weave Constructions for Garment & Home"
-    metaTitle="Jacquard Fabric Supplier for Apparel Manufacturers India | JNC Fabrics"
-    metaDescription="Custom jacquard fabric manufacturer in India for apparel and garment brands: damask, brocade, florals and your own artwork. BCI, GOTS, OEKO-TEX certified. Export-ready."
+    metaTitle="Jacquard Fabric Manufacturer & Supplier India | JNC Fabrics"
+    metaDescription="Jacquard fabric manufacturer in India. Custom florals, damask, brocade and geometric designs for apparel and home, made to your design. Mill-direct export."
     keywords="jacquard fabric manufacturer India, jacquard fabric exporter, damask fabric India, custom jacquard India"
     intro="A jacquard loom controls each warp thread independently, allowing intricate patterns — florals, paisleys, damasks and geometric repeats — to be woven directly into the fabric."
     quickFacts={[

@@ -11,8 +11,8 @@ const OrganicCottonFabric = () => (
     slug="organic-cotton"
     productName="Organic Cotton Fabric"
     title="Organic Cotton Fabric — GOTS Certified Woven Fabric from India"
-    metaTitle="GOTS Certified Organic Cotton Fabric Manufacturer India | JNC"
-    metaDescription="GOTS and OCS certified organic cotton woven fabric from India — plain, dobby, yarn-dyed and jacquard for garments and home. Small quantities to bulk."
+    metaTitle="Organic Cotton Fabric Manufacturer & Exporter India | JNC"
+    metaDescription="Organic cotton woven fabric manufacturer and exporter in India: plain, dobby, yarn-dyed and jacquard. GOTS and OCS certified cotton available. Mill-direct."
     keywords="organic cotton fabric manufacturer India GOTS, GOTS certified fabric India, organic cotton woven fabric exporter"
     intro="Janki Nath & Co. is a woven fabric manufacturer and exporter in New Delhi, weaving since 1968. We make organic cotton fabric in plain, poplin, chambray, dobby, yarn-dyed and jacquard constructions for garments and home use. GOTS and OCS certified organic cotton is available, depending on the quality. Tell us which claim your product needs and we will advise which one applies."
     quickFacts={[

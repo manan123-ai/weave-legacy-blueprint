@@ -13,7 +13,7 @@ const WovenFabricExporterIndia = () => (
   <div className="min-h-screen">
     <SEO
       title="Woven Fabric Exporter India | Fabric Exporter | JNC Fabrics"
-      description="Janki Nath & Co. is a woven fabric exporter in India — mill-direct, BCI GOTS OEKO-TEX GRS certified, MOQ for development and bulk, full export documentation and Incoterms support."
+      description="Janki Nath & Co. is a woven fabric exporter in India: mill-direct, certified options available, development and bulk quantities, full export documentation."
       path={PATH}
       keywords="woven fabric exporter India, fabric exporter India, fabric export MOQ, Incoterms fabric export India"
       jsonLd={[
@@ -107,7 +107,7 @@ const WovenFabricExporterIndia = () => (
             </p>
             <div className="grid gap-3 sm:grid-cols-2">
               {[
-                ['FOB (Free on Board)', 'Our standard export pricing basis — from the nearest Indian port. Most common for buyers managing their own freight forwarder.'],
+                ['Pricing basis', 'Confirmed per quality and quantity when we reply to your enquiry.'],
                 ['CIF (Cost, Insurance & Freight)', 'Available on request — we arrange freight and insurance to your destination port.'],
                 ['EXW (Ex Works)', 'Collection directly from our weaving unit or head office — buyer arranges all onward transport.'],
                 ['DDP (Delivered Duty Paid)', 'Available for select markets on request — discuss at inquiry stage.'],

@@ -10,7 +10,7 @@ const UpholsteryFabric = () => (
     productName="Upholstery & Home Furnishing Fabric"
     title="Upholstery Fabric — Woven Furnishing Fabrics for Furniture, Contract & Hospitality"
     metaTitle="Upholstery Fabric Manufacturer & Exporter India | JNC Fabrics"
-    metaDescription="Upholstery fabric export from India: sofa, curtain and drapery fabrics direct from the mill. OEKO-TEX and GRS certified, exported to the USA, UK and Europe."
+    metaDescription="Upholstery fabric from India for sofas, curtains and drapery: plain, dobby, jacquard and yarn-dyed in cotton, blends and linen. Mill-direct export."
     keywords="upholstery fabric manufacturer India, home furnishing fabric India, sofa fabric manufacturer"
     intro="JNC produces woven upholstery fabrics engineered for the mechanical stress of upholstered furniture — sofas, chairs, ottomans, headboards and banquettes."
     quickFacts={[
