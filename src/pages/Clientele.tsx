@@ -20,8 +20,8 @@ const Clientele = () => {
     {
       icon: Clock,
       title: 'Lead Times',
-      value: '45-60 Days',
-      description: 'Ex Delhi: about 45 days for most qualities, about 60 days for yarn-dyed and jacquard',
+      value: 'On Enquiry',
+      description: 'Lead time confirmed per quality and quantity at the time of enquiry',
     },
     {
       icon: Settings,

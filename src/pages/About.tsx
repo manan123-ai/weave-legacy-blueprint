@@ -33,7 +33,7 @@ const About = () => {
     <div className="min-h-screen">
       <SEO
         title="About JNC Fabrics — Woven Fabric Manufacturer & Exporter, New Delhi"
-        description="Family-run woven fabric manufacturer and exporter in New Delhi since 1968. BCI, GOTS, OCS, OEKO-TEX and GRS certified. Exporting to 20+ countries."
+        description="Family-run woven fabric manufacturer and exporter in New Delhi since 1968. Certified options available. Exporting to the USA, UK, Europe, Japan and Australia."
         path="/about"
         jsonLd={[
           {

@@ -12,7 +12,7 @@ const Export = () => (
   <div className="min-h-screen">
     <SEO
       title="Woven Fabric Supplier India Export — New Delhi Manufacturer | JNC Fabrics"
-      description="Woven fabric supplier from India for export — fabric manufacturer based in New Delhi, mill-direct FOB pricing, BCI GOTS OEKO-TEX certified. Supplying buyers across USA, UK, Germany, France, Japan, Australia, UAE."
+      description="Woven fabric supplier from India for export: manufacturer based in New Delhi, mill-direct, certified options available. Supplying buyers across the USA, UK, Europe, Japan and Australia."
       path="/export"
       jsonLd={[
         {
@@ -47,7 +47,7 @@ const Export = () => (
         </div>
       </section>
 
-      <KineticStrip text="Mill Direct · FOB New Delhi · 20+ Countries" />
+      <KineticStrip text="Mill Direct · Export Documentation · 20+ Countries" />
 
       <section className="py-24">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
@@ -65,10 +65,10 @@ const Export = () => (
             </p>
             <div className="grid gap-3 sm:grid-cols-2">
               {[
-                ['Pricing', 'FOB New Delhi · CIF available on request'],
+                ['Pricing', 'Confirmed per quality and quantity on enquiry'],
                 ['Payment', 'TT (Telegraphic Transfer) · LC (Letter of Credit)'],
                 ['Shipping', 'Air freight and sea freight both available'],
-                ['Lead Time', 'About 45 days (greige and most qualities) · about 60 days (yarn-dyed, jacquard) · ex Delhi'],
+                ['Lead Time', 'Confirmed per quality and quantity at the time of enquiry'],
                 ['Minimum Order', 'Small quantities to bulk · sampling and custom development from 150 m, bulk from 1,500 m per quality (depends on the quality)'],
                 ['Widths', '48 in to 120 in, and wider to order'],
               ].map(([l, v]) => (

@@ -9,8 +9,8 @@ const TERMS: [string, string][] = [
   ['Bulk minimum', '1,500 m per quality'],
   ['Development', 'From 150 m through our sampling unit, depending on the quality. Some qualities need a higher quantity.'],
   ['Widths', '48 in to 120 in, and wider to order'],
-  ['Lead time', 'About 45 days for greige and most qualities, about 60 days for yarn-dyed and jacquard, ex Delhi'],
-  ['Pricing', 'FOB New Delhi. CIF available on request'],
+  ['Lead time', 'Confirmed per quality and quantity at the time of enquiry'],
+  ['Pricing', 'Confirmed per quality and quantity on enquiry'],
   ['Payment', 'TT (Telegraphic Transfer) or LC (Letter of Credit)'],
   ['Shipping', 'Air freight and sea freight both available'],
 ];
@@ -32,7 +32,7 @@ const FAQS: [string, string][] = [
   ],
   [
     'How long does an order take?',
-    'Lead time is about 45 days for greige and most qualities, and about 60 days for yarn-dyed and jacquard, ex Delhi. Sampling comes first, and bulk starts after approval.',
+    'Lead time is confirmed per quality and quantity at the time of enquiry. Sampling comes first, and bulk starts after approval.',
   ],
   [
     'Which documents come with a shipment?',

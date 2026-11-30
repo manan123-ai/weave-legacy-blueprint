@@ -98,7 +98,7 @@ const Index = () => {
                 name: 'What is the lead time for fabric orders from Janki Nath & Co.?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'Lead time is about 45 days for greige and most qualities, and about 60 days for yarn-dyed and jacquard, ex Delhi, from our head office in Mayapuri Industrial Area.',
+                  text: 'Lead time depends on the quality, construction and quantity. We confirm it when we reply to your enquiry.',
                 },
               },
               {

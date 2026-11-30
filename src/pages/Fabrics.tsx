@@ -221,7 +221,7 @@ const Fabrics = () => {
     <div className="min-h-screen">
       <SEO
         title="Woven Fabric Manufacturer India — Cotton, Linen & Jacquard | JNC"
-        description="Mill-direct woven fabric manufacturer in India — cotton, linen, jacquard, viscose, dobby and more. Exporting to the USA, UK and Europe. BCI, GOTS and GRS certified."
+        description="Mill-direct woven fabric manufacturer in India: cotton, linen, jacquard, viscose, dobby and more. Exporting to the USA, UK and Europe. Certified options available."
         path="/fabrics"
       />
       <Breadcrumbs items={[{ name: 'Fabrics' }]} />

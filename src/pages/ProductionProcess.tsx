@@ -109,7 +109,7 @@ const ProductionProcess = () => {
     <div className="min-h-screen">
       <SEO
         title="Fabric Manufacturing & Production | JNC Fabrics India"
-        description="Mill-direct woven fabric export from India. Custom development to bulk production. BCI, GOTS, OCS, OEKO-TEX certified. FOB pricing. 45-60 day lead times."
+        description="Mill-direct woven fabric export from India. Custom development to bulk production. Certified options available."
         path="/production"
       />
       <Breadcrumbs items={[{ name: 'Production' }]} />
@@ -182,7 +182,7 @@ const ProductionProcess = () => {
               <div className="border-l-2 border-primary pl-6">
                 <h3 className="font-serif text-lg font-semibold text-primary mb-3">Lead Times</h3>
                 <p className="font-body text-sm text-muted-foreground leading-relaxed">
-                  About 45 days for greige and most qualities, and about 60 days for yarn-dyed and jacquard, ex Delhi. FOB New Delhi pricing available.
+                  Lead time is confirmed per quality and quantity at the time of enquiry.
                 </p>
               </div>
             </Reveal>
