@@ -50,7 +50,7 @@ const OrganicCottonFabric = () => (
       {
         heading: 'Dyed Organic Cotton, Including Yarn-Dyed',
         paragraphs: [
-          'We weave the fabric ourselves. Dyeing is done through our nominated, approved dyeing partners, so dyed GOTS organic cotton fabric is possible, including yarn-dyed. Tell us the colours and the construction you need.',
+          'Dyed GOTS organic cotton fabric is possible, including yarn-dyed. Tell us the colours and the construction you need.',
         ],
       },
       {
@@ -114,7 +114,7 @@ const OrganicCottonFabric = () => (
       { q: 'What is the minimum order for organic cotton fabric?', a: 'Bulk orders start at 1,500 m per quality. Sampling and custom development start from 150 m. Both depend on the quality.' },
       { q: 'How long does it take?', a: 'It depends on the quality, construction and quantity. Send us your requirement and we confirm on enquiry.' },
       { q: 'Is all your cotton organic?', a: 'No. Organic cotton is one part of our range. We also supply BCI and other cotton.' },
-      { q: 'Can you supply dyed organic cotton?', a: 'Yes, through our nominated, approved dyeing partners, including yarn-dyed.' },
+      { q: 'Can you supply dyed organic cotton?', a: 'Yes, including yarn-dyed. Tell us the colours and the construction you need.' },
       { q: 'Can you supply a transaction certificate?', a: 'Yes, per shipment on request.' },
       { q: 'How do I verify a GOTS certificate?', a: 'Ask the supplier for its current GOTS scope certificate and, for each order, the transaction certificate, and check the certified company in the public GOTS database. Both documents should name the products and the certified processing units.' },
       { q: 'What is the difference between GOTS organic and the "made with organic" label?', a: 'Under GOTS, a product can be labelled "organic" when at least 95 percent of its fibres are certified organic, and "made with organic" when at least 70 percent are. Tell us which label your product needs and we will advise on the construction.' },
