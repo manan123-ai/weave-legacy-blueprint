@@ -30,6 +30,7 @@ const ROUTES = [
   '/blog/how-to-read-a-fabric-construction',
   '/blog/twill-drill-gabardine-duck-compared',
   '/blog/choosing-fabric-by-season-and-weight',
+  '/blog/greige-rfd-bleached-dyed-fabric',
 ];
 
 const DIST = path.resolve('dist');
