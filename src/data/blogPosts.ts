@@ -606,6 +606,39 @@ export const blogPosts: BlogPost[] = [
       "[Contact us](/contact): jcofabrics@yahoo.co.in",
     ],
   },
+  {
+    slug: 'greige-rfd-bleached-dyed-fabric',
+    title: 'Greige, RFD, Bleached or Dyed: Which Fabric Stage Should You Buy?',
+    metaDescription:
+      'Greige, RFD, bleached, dyed or yarn-dyed: what each fabric stage means and which one to order for your dyeing, printing or cutting plan.',
+    excerpt:
+      'The same woven cloth can be bought at five stages. What each one means, and which to choose.',
+    date: '2026-12-12',
+    dateDisplay: 'December 12, 2026',
+    author: 'Manan Bhasin',
+    content: [
+      "The same woven cloth can be bought at different stages. Choosing the right one saves time and avoids paying for processing you will repeat. Here is what each term means.",
+      "## The stages at a glance",
+      "TABLE:Stage|What it is|Buy it when\\nGreige|Cloth straight from the loom, not processed|You dye, print or finish it yourself\\nRFD (ready for dyeing)|Cleaned and prepared so it takes dye evenly|You want to dye garments or cloth yourself\\nBleached|Whitened cloth|You need white, or a clean base for pale shades and prints\\nDyed|Cloth dyed to a colour|You want one solid colour, ready to cut\\nYarn-dyed|Yarn dyed before weaving|You want stripes or checks woven into the cloth",
+      "## Greige",
+      "Greige is loom-state fabric. It still carries the size and natural impurities from weaving, so it looks off-white or beige and does not absorb dye evenly. It suits converters, processors and brands with their own dye house. See our [greige fabric](/fabrics/greige) page.",
+      "## RFD",
+      "RFD stands for ready for dyeing. The cloth has been prepared so that dye can penetrate evenly. It is common for garment dyeing, where a finished garment is dyed after stitching.",
+      "## Bleached",
+      "Bleached fabric has been whitened. Use it for white garments and bed linen, or as a base for light shades and prints.",
+      "## Dyed",
+      "Piece-dyed fabric is dyed after weaving into one solid colour. Colour approval usually starts with a lab dip.",
+      "## Yarn-dyed",
+      "Here the yarn is dyed first and then woven, so stripes, checks and plaids are part of the cloth. Our guide on [yarn-dyed vs piece-dyed fabric](/blog/yarn-dyed-vs-piece-dyed-fabric-guide) compares the two, and the [yarn-dyed fabric](/fabrics/yarn-dyed) page shows the types.",
+      "## How to choose",
+      "If you control your own colour, start with greige or RFD. If you want a ready solid colour, order dyed. If the design is a stripe or check, order yarn-dyed. If you are unsure, tell us the garment and how you plan to process it.",
+      "## What to send with your enquiry",
+      "State the stage you need, along with the construction, composition, width, quantity and end use. [How to brief a fabric manufacturer](/blog/how-to-brief-a-fabric-manufacturer) lists the details, and [how our sampling works](/sampling) explains what happens next.",
+      "Related reading: [Greige fabric range](/fabrics/greige) | [Cotton fabric range](/fabrics/cotton) | [Yarn-dyed fabric range](/fabrics/yarn-dyed) | [Choosing fabric by season and weight](/blog/choosing-fabric-by-season-and-weight) | [How our sampling works](/sampling)",
+      "Choosing a fabric stage? Reach out directly: jcofabrics@yahoo.co.in | [WhatsApp: +91 9891542727](https://wa.me/919891542727)",
+      "[Contact us](/contact): jcofabrics@yahoo.co.in",
+    ],
+  },
 ];
 
 export const getPostBySlug = (slug: string) =>
