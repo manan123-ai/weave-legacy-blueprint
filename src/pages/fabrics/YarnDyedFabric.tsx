@@ -8,8 +8,8 @@ const YarnDyedFabric = () => (
     slug="yarn-dyed"
     productName="Yarn Dyed Fabric"
     title="Yarn-Dyed Woven Fabrics — Checks, Stripes & Plaids"
-    metaTitle="Yarn Dyed Fabric Manufacturer India — Stripes, Checks & Plaids | JNC"
-    metaDescription="Yarn dyed fabric manufacturer in India: stripes, checks and plaids for shirting, apparel and home furnishing. Consistent colour on every reorder. Mill-direct export."
+    metaTitle="Yarn-Dyed Fabric Manufacturer India | Checks, Stripes | JNC"
+    metaDescription="Yarn-dyed fabric manufacturer in India: checks, stripes, plaids, herringbone and more, in any weave, for garments and home furnishing. Mill-direct export."
     keywords="yarn dyed fabric manufacturer India, checks stripes fabric India, yarn dyed export"
     intro="Yarn dyeing means the thread is dyed before weaving, so the colour is woven into the structure rather than printed on top. The result is richer depth of colour and better wash fastness."
     quickFacts={[
@@ -60,7 +60,7 @@ const YarnDyedFabric = () => (
       {
         heading: 'Our Yarn Dyed Range',
         bullets: [
-          { label: 'Constructions', value: 'Checks · Stripes · Plaids · Windowpanes · Houndstooth · Madras · Chambray · Oxford' },
+          { label: 'Constructions', value: 'Checks · Stripes · Plaids · Windowpanes · Houndstooth · Herringbone · Madras · Chambray · Oxford · Plain, twill, dobby and jacquard weaves' },
           { label: 'Compositions', value: 'Cotton · Linen · Cotton/Linen · Viscose · Blends with Lycra' },
           { label: 'Colour', value: 'Custom colour combinations developed to your specification, with lab dip matching available.' },
         ],
@@ -77,6 +77,13 @@ const YarnDyedFabric = () => (
         paragraphs: [
           'Check: lines of colour crossing in both directions. Stripe: lines running in one direction. Plaid: wider, layered checks in several colours. Windowpane: fine lines forming large open squares. Houndstooth: a broken check with pointed shapes. Madras: a light cotton plaid. Chambray: a soft plain weave with a coloured warp. Oxford: a durable basket-style weave.',
         ],
+      },
+      {
+        heading: 'Every Weave in Yarn-Dyed, for Garments and Home',
+        paragraphs: [
+          'Yarn-dyed is not limited to checks and stripes. We weave yarn-dyed in all weaves, including plain, twill, herringbone, dobby and jacquard, for both garment and home furnishing use. Tell us the weave, the colours and the end use and we confirm what we can make.',
+        ],
+        links: [{ label: 'Dobby fabric', to: '/fabrics/dobby' }, { label: 'Jacquard fabric', to: '/fabrics/jacquard' }, { label: 'Twill and drill fabric', to: '/fabrics/twill' }, { label: 'Home furnishing fabric', to: '/fabrics/home-furnishing' }],
       },
       {
         heading: 'What We Offer',
@@ -99,6 +106,8 @@ const YarnDyedFabric = () => (
       { q: 'Can you match my colours?', a: 'Yes. We develop custom colour combinations and offer lab dip matching. Send us a Pantone reference or a swatch.' },
       { q: 'Which fibres do you weave yarn-dyed fabric in?', a: 'Cotton, linen, cotton-linen blends, viscose and blends with Lycra.' },
       { q: 'Does yarn-dyed fabric fade less than printed fabric?', a: 'Because the colour is dyed into the yarn before weaving, the pattern is woven in, not printed on top. Fastness depends on the dye and the quality, so tell us your wash and light requirements.' },
+      { q: 'Which weaves can you make in yarn-dyed?', a: 'All weaves, including plain, twill, herringbone, dobby and jacquard, for garments and for home furnishing.' },
+      { q: 'Do you make yarn-dyed for home furnishing as well as garments?', a: 'Yes, for both garment and home furnishing use.' },
     ]}
   />
 );
