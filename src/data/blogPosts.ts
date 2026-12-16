@@ -639,6 +639,35 @@ export const blogPosts: BlogPost[] = [
       "[Contact us](/contact): jcofabrics@yahoo.co.in",
     ],
   },
+  {
+    slug: 'fabric-shrinkage-and-colour-fastness',
+    title: "Shrinkage and Colour Fastness: What to Agree Before Bulk Fabric",
+    metaDescription:
+      'What to agree on fabric shrinkage and colour fastness before bulk: warp and weft limits, wash method, washing, rubbing and light fastness.',
+    excerpt:
+      'Two points to settle before bulk fabric, not after cutting.',
+    date: '2026-12-16',
+    dateDisplay: 'December 16, 2026',
+    author: 'Manan Bhasin',
+    content: [
+      "Two fabrics can look the same on the table and behave very differently after washing. Shrinkage and colour fastness are the two points to settle before bulk, not after cutting.",
+      "## Shrinkage",
+      "Fabric is held under tension during weaving and finishing. Washing lets it relax, so it can become shorter or narrower. Cotton, linen and viscose are all worth checking.",
+      "Agree three things in writing: the limit you accept in warp and in weft, the wash and drying method it is measured by, and whether you need a pre-shrunk or sanforised finish.",
+      "Then allow for the agreed figure in your patterns.",
+      "## Colour fastness",
+      "Colour fastness is how well a colour holds. Ask about the conditions your product will really meet. In washing, does the colour fade, or stain white cloth washed with it? In rubbing, does colour come off, dry or wet? In light, will it sit in sunlight, as curtains do?",
+      "Deep shades and yarn-dyed checks with white grounds deserve particular care.",
+      "## How to put it in your enquiry",
+      "State the end use, the wash care you will print on the label and any test standard or grade your buyer requires. If you have no standard yet, tell us how the product will be washed and we can discuss suitable limits.",
+      "## Before you approve bulk",
+      "Wash a sample the way your customer will. Measure it before and after, and compare the colour against an unwashed piece.",
+      "Planning a new quality? Share the composition, weight, width, end use and quantity through our website and we will revert.",
+      "Related reading: [Greige, RFD, bleached or dyed](/blog/greige-rfd-bleached-dyed-fabric) | [Yarn-dyed fabric range](/fabrics/yarn-dyed) | [How to brief a fabric manufacturer](/blog/how-to-brief-a-fabric-manufacturer)",
+      "Planning a fabric? Reach out directly: jcofabrics@yahoo.co.in | [WhatsApp: +91 9891542727](https://wa.me/919891542727)",
+      "[Contact us](/contact): jcofabrics@yahoo.co.in",
+    ],
+  },
 ];
 
 export const getPostBySlug = (slug: string) =>
