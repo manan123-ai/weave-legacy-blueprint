@@ -33,6 +33,10 @@ const CottonFabric = lazy(() => import("./pages/fabrics/CottonFabric"));
 const LinenFabric = lazy(() => import("./pages/fabrics/LinenFabric"));
 const JacquardFabric = lazy(() => import("./pages/fabrics/JacquardFabric"));
 const YarnDyedFabric = lazy(() => import("./pages/fabrics/YarnDyedFabric"));
+const YarnDyedGingham = lazy(() => import("./pages/fabrics/YarnDyedGingham"));
+const YarnDyedChecks = lazy(() => import("./pages/fabrics/YarnDyedChecks"));
+const YarnDyedPlaid = lazy(() => import("./pages/fabrics/YarnDyedPlaid"));
+const YarnDyedStripes = lazy(() => import("./pages/fabrics/YarnDyedStripes"));
 const UpholsteryFabric = lazy(() => import("./pages/fabrics/UpholsteryFabric"));
 const ViscoseFabric = lazy(() => import("./pages/fabrics/ViscoseFabric"));
 const DobbyFabric = lazy(() => import("./pages/fabrics/DobbyFabric"));
@@ -95,6 +99,10 @@ const App = () => {
             <Route path="/fabrics/linen" element={<LinenFabric />} />
             <Route path="/fabrics/jacquard" element={<JacquardFabric />} />
             <Route path="/fabrics/yarn-dyed" element={<YarnDyedFabric />} />
+            <Route path="/fabrics/yarn-dyed-gingham" element={<YarnDyedGingham />} />
+            <Route path="/fabrics/yarn-dyed-checks" element={<YarnDyedChecks />} />
+            <Route path="/fabrics/yarn-dyed-plaid" element={<YarnDyedPlaid />} />
+            <Route path="/fabrics/yarn-dyed-stripes" element={<YarnDyedStripes />} />
             <Route path="/fabrics/upholstery" element={<UpholsteryFabric />} />
             <Route path="/fabrics/viscose" element={<ViscoseFabric />} />
             <Route path="/fabrics/dobby" element={<DobbyFabric />} />
