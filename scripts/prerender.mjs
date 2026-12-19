@@ -5,7 +5,7 @@ import path from 'path';
 
 const ROUTES = [
   '/', '/about', '/fabrics', '/fabrics/cotton', '/fabrics/linen',
-  '/fabrics/jacquard', '/fabrics/yarn-dyed', '/fabrics/upholstery',
+  '/fabrics/jacquard', '/fabrics/yarn-dyed', '/fabrics/yarn-dyed-gingham', '/fabrics/yarn-dyed-checks', '/fabrics/yarn-dyed-plaid', '/fabrics/yarn-dyed-stripes', '/fabrics/upholstery',
   '/fabrics/viscose', '/fabrics/dobby', '/fabrics/certified',
   '/fabrics/crepe', '/fabrics/twill', '/fabrics/indigo', '/fabrics/lurex',
   '/fabrics/ikat', '/fabrics/greige', '/fabrics/home-furnishing', '/fabrics/organic-cotton', '/fabrics/recycled', '/fabrics/lycra-blends', '/fabrics/woven-fabric-exporter-india', '/request-samples',
