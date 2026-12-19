@@ -70,7 +70,7 @@ const YarnDyedFabric = () => (
         paragraphs: [
           'Shirts and blouses. Dresses. Trousers and co-ord sets. Cushion covers, table linen and curtain panels.',
         ],
-        links: [{ label: 'Dobby fabric: textured weaves, also yarn-dyed', to: '/fabrics/dobby' }, { label: 'Cotton fabric range', to: '/fabrics/cotton' }, { label: 'Home furnishing fabric', to: '/fabrics/home-furnishing' }],
+        links: [{ label: 'Gingham fabric', to: '/fabrics/yarn-dyed-gingham' }, { label: 'Check fabric, including twill checks', to: '/fabrics/yarn-dyed-checks' }, { label: 'Plaid and tartan fabric', to: '/fabrics/yarn-dyed-plaid' }, { label: 'Stripe fabric', to: '/fabrics/yarn-dyed-stripes' }, { label: 'Dobby fabric: textured weaves, also yarn-dyed', to: '/fabrics/dobby' }, { label: 'Cotton fabric range', to: '/fabrics/cotton' }, { label: 'Home furnishing fabric', to: '/fabrics/home-furnishing' }],
       },
       {
         heading: 'Checks, Stripes and Plaids at a Glance',
@@ -81,7 +81,7 @@ const YarnDyedFabric = () => (
       {
         heading: 'Every Weave in Yarn-Dyed, for Garments and Home',
         paragraphs: [
-          'Yarn-dyed is not limited to checks and stripes. We weave yarn-dyed in all weaves, including plain, twill, herringbone, dobby and jacquard, for both garment and home furnishing use. Tell us the weave, the colours and the end use and we confirm what we can make.',
+          'Yarn-dyed is not limited to checks and stripes. We weave yarn-dyed in all weaves, including plain, twill, herringbone, dobby and jacquard, for both garment and home furnishing use. Tell us the weave, the colours and the end use and we confirm what we can make. Twill checks, plaids and every kind of yarn-dyed fabric can be developed to your requirement, in any construction and weight.',
         ],
         links: [{ label: 'Dobby fabric', to: '/fabrics/dobby' }, { label: 'Jacquard fabric', to: '/fabrics/jacquard' }, { label: 'Twill and drill fabric', to: '/fabrics/twill' }, { label: 'Home furnishing fabric', to: '/fabrics/home-furnishing' }],
       },
@@ -93,7 +93,7 @@ const YarnDyedFabric = () => (
       },
       {
         heading: 'Certifications',
-        paragraphs: ['BCI cotton is available. GOTS and OCS certified cotton is available, and OEKO-TEX Standard 100 and GRS are available on request, depending on the quality. We confirm what applies to each quality.'],
+        paragraphs: ['Certified yarn-dyed fabric is available. BCI cotton is available. GOTS and OCS certified cotton is available, and OEKO-TEX Standard 100 and GRS are available on request, depending on the quality. We confirm what applies to each quality.'],
       },
       {
         heading: 'Enquire',

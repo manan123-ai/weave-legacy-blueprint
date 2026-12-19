@@ -52,6 +52,7 @@ const OrganicCottonFabric = () => (
         paragraphs: [
           'Dyed GOTS organic cotton fabric is possible, including yarn-dyed. Tell us the colours and the construction you need.',
         ],
+        links: [{ label: 'Yarn-dyed fabric: checks, stripes, plaids and gingham', to: '/fabrics/yarn-dyed' }],
       },
       {
         heading: 'GOTS or OCS: Which Claim Does Your Product Need?',
