@@ -31,7 +31,7 @@ const ROUTES = [
   '/blog/twill-drill-gabardine-duck-compared',
   '/blog/choosing-fabric-by-season-and-weight',
   '/blog/greige-rfd-bleached-dyed-fabric',
-  '/blog/fabric-shrinkage-and-colour-fastness',
+  '/blog/fabric-shrinkage-and-colour-fastness', '/blog/gingham-check-plaid-tartan-stripe-difference',
 ];
 
 const DIST = path.resolve('dist');
