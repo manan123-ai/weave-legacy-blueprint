@@ -1,6 +1,10 @@
 import FabricCategoryPage from '@/components/FabricCategoryPage';
 import ydPlaidA from '@/assets/organic-cotton-yarn-dyed-red-plaid.jpg';
 import ydPlaidB from '@/assets/yarn-dyed-plaid-red.jpg';
+import ydPlaidRedBlack from '@/assets/yarn-dyed-plaid-red-black.jpg';
+import ydTartan from '@/assets/yarn-dyed-tartan-green-red-navy.jpg';
+import ydPlaidBlue from '@/assets/yarn-dyed-plaid-blue-white.jpg';
+import ydPlaidTeal from '@/assets/yarn-dyed-plaid-red-teal.jpg';
 
 const YarnDyedPlaid = () => (
   <FabricCategoryPage
@@ -20,6 +24,10 @@ const YarnDyedPlaid = () => (
     images={[
       { src: ydPlaidA, alt: 'Yarn-dyed woven plaid fabric in red, black and white' },
       { src: ydPlaidB, alt: 'Yarn-dyed woven plaid fabric, close view' },
+      { src: ydPlaidRedBlack, alt: 'Red, black and white plaid woven fabric with folds' },
+      { src: ydTartan, alt: 'Navy tartan woven fabric with green and red lines' },
+      { src: ydPlaidBlue, alt: 'Blue and white plaid woven fabric, close-up' },
+      { src: ydPlaidTeal, alt: 'Red plaid woven fabric with teal and white lines' },
     ]}
     sections={[
       {

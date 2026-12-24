@@ -1,6 +1,10 @@
 import FabricCategoryPage from '@/components/FabricCategoryPage';
 import ydStripeA from '@/assets/yarn-dyed-stripes-yellow-white.jpg';
 import ydStripeB from '@/assets/yarn-dyed-stripes-blue-brown.jpg';
+import ydStripePink from '@/assets/yarn-dyed-stripes-pink-white.jpg';
+import ydStripeBW from '@/assets/yarn-dyed-stripes-black-white.jpg';
+import ydStripeBlue from '@/assets/yarn-dyed-stripes-blue-red-pin.jpg';
+import ydStripeCurtain from '@/assets/yarn-dyed-stripes-curtain-blue-beige.jpg';
 
 const YarnDyedStripes = () => (
   <FabricCategoryPage
@@ -20,6 +24,10 @@ const YarnDyedStripes = () => (
     images={[
       { src: ydStripeA, alt: 'Yarn-dyed woven stripe fabric in yellow and white' },
       { src: ydStripeB, alt: 'Yarn-dyed woven stripe fabric in blue, white and brown' },
+      { src: ydStripePink, alt: 'Pink and white striped woven fabric' },
+      { src: ydStripeBW, alt: 'Black and white striped woven fabric with folds' },
+      { src: ydStripeBlue, alt: 'Blue woven stripe fabric with fine red lines' },
+      { src: ydStripeCurtain, alt: 'Blue and beige striped fabric hanging as a curtain' },
     ]}
     sections={[
       {

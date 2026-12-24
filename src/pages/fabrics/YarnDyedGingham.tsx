@@ -1,6 +1,8 @@
 import FabricCategoryPage from '@/components/FabricCategoryPage';
 import ydGingham from '@/assets/organic-cotton-yarn-dyed-gingham.jpg';
 import ydBlueCheck from '@/assets/organic-cotton-yarn-dyed-blue-check.jpg';
+import ydGinghamNavy from '@/assets/yarn-dyed-gingham-navy-white.jpg';
+import ydGinghamGreen from '@/assets/yarn-dyed-gingham-green-white.jpg';
 
 const YarnDyedGingham = () => (
   <FabricCategoryPage
@@ -20,6 +22,8 @@ const YarnDyedGingham = () => (
     images={[
       { src: ydGingham, alt: 'Yarn-dyed gingham check fabric' },
       { src: ydBlueCheck, alt: 'Yarn-dyed woven check fabric in blue and white' },
+      { src: ydGinghamNavy, alt: 'Navy and white gingham check woven fabric, close-up' },
+      { src: ydGinghamGreen, alt: 'Green and white gingham check woven fabric' },
     ]}
     sections={[
       {

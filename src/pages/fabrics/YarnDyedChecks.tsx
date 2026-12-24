@@ -1,6 +1,10 @@
 import FabricCategoryPage from '@/components/FabricCategoryPage';
 import ydCheckGB from '@/assets/yarn-dyed-check-green-blue.jpg';
 import ydTartan from '@/assets/organic-cotton-yarn-dyed-tartan-check.jpg';
+import ydCheckBlue from '@/assets/yarn-dyed-check-blue-white.jpg';
+import ydCheckRedBlue from '@/assets/yarn-dyed-check-red-blue.jpg';
+import ydCheckYellow from '@/assets/yarn-dyed-check-yellow-natural.jpg';
+import ydCheckSuiting from '@/assets/yarn-dyed-check-suiting-swatches.jpg';
 
 const YarnDyedChecks = () => (
   <FabricCategoryPage
@@ -20,6 +24,10 @@ const YarnDyedChecks = () => (
     images={[
       { src: ydCheckGB, alt: 'Yarn-dyed woven check in green, blue and yellow' },
       { src: ydTartan, alt: 'Yarn-dyed woven tartan check fabric' },
+      { src: ydCheckBlue, alt: 'Blue and white woven check fabric' },
+      { src: ydCheckRedBlue, alt: 'Red and blue woven check fabric, close-up' },
+      { src: ydCheckYellow, alt: 'Yellow and natural woven check fabric' },
+      { src: ydCheckSuiting, alt: 'Assorted checked suiting fabric swatches' },
     ]}
     sections={[
       {
